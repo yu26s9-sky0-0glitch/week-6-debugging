@@ -1,0 +1,1507 @@
+[2026-05-13 09:50:53] INFO - Library system initialized
+[2026-05-13 09:50:53] INFO - Library Management System started
+[2026-05-13 09:50:53] INFO - Starting data load operation
+[2026-05-13 09:50:53] INFO - Created data directory
+[2026-05-13 09:50:53] WARN - items.csv not found. Please ensure the data directory contains this file.
+[2026-05-13 09:50:53] INFO - Data load operation completed successfully
+[2026-05-13 09:50:53] DEBUG - Retrieved all items, count: 0
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 09:58:02] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 09:58:02] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Search performed for: 'java', results: 0
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 09:58:02] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 09:58:02] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] DEBUG - Retrieved available items, count: 5
+[2026-05-13 09:58:02] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] DEBUG - Retrieved available items, count: 4
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 09:58:02] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 09:58:02] INFO - Creator search for 'john', results: 1
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 09:58:02] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] WARN - Invalid email format: invalid
+[2026-05-13 09:58:02] WARN - Invalid email format: test@
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] DEBUG - Retrieved all items, count: 5
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 09:58:02] INFO - Library system initialized
+[2026-05-13 09:58:02] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 09:58:02] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 09:58:02] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 09:58:02] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 09:58:02] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 09:58:02] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 09:58:02] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 09:58:02] WARN - Invalid ISBN format: 123
+[2026-05-13 09:58:02] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 09:58:02] WARN - Invalid ISBN format: null
+[2026-05-13 10:05:45] INFO - Library system initialized
+[2026-05-13 10:24:50] INFO - Library system initialized
+[2026-05-13 10:40:50] INFO - Library system initialized
+[2026-05-13 10:40:50] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:50] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:50] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:50] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:50] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:50] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:50] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:50] INFO - Library system initialized
+[2026-05-13 10:40:50] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:50] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:50] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:50] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:50] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:50] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:50] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:50] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 10:40:50] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 10:40:50] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 10:40:50] INFO - Library system initialized
+[2026-05-13 10:40:50] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:50] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:50] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:50] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:50] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:50] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:50] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:50] INFO - Search performed for: 'java', results: 0
+[2026-05-13 10:40:50] INFO - Library system initialized
+[2026-05-13 10:40:50] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:50] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:50] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:50] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:50] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:50] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:50] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:50] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 10:40:51] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 10:40:51] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] DEBUG - Retrieved available items, count: 5
+[2026-05-13 10:40:51] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] DEBUG - Retrieved available items, count: 4
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 10:40:51] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 10:40:51] INFO - Creator search for 'john', results: 1
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 10:40:51] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] WARN - Invalid email format: invalid
+[2026-05-13 10:40:51] WARN - Invalid email format: test@
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] DEBUG - Retrieved all items, count: 5
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 10:40:51] INFO - Library system initialized
+[2026-05-13 10:40:51] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 10:40:51] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 10:40:51] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 10:40:51] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 10:40:51] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 10:40:51] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 10:40:51] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 10:40:51] WARN - Invalid ISBN format: 123
+[2026-05-13 10:40:51] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 10:40:51] WARN - Invalid ISBN format: null
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:17:59] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:17:59] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Search performed for: 'java programming', results: 0
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:17:59] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:17:59] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:17:59] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:17:59] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:17:59] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:17:59] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] WARN - Invalid email format: invalid
+[2026-05-13 11:17:59] WARN - Invalid email format: test@
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:17:59] INFO - Library system initialized
+[2026-05-13 11:17:59] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:17:59] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:17:59] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:17:59] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:17:59] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:17:59] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:17:59] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:17:59] WARN - Invalid ISBN format: 123
+[2026-05-13 11:17:59] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:17:59] WARN - Invalid ISBN format: null
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:19:37] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:19:37] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Search performed for: 'Java', results: 1
+[2026-05-13 11:19:37] INFO - Search performed for: 'Programming', results: 2
+[2026-05-13 11:19:37] INFO - Search performed for: 'Inception', results: 1
+[2026-05-13 11:19:37] INFO - Search performed for: 'NonExistent', results: 0
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:19:37] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:19:37] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:19:37] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:19:37] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:19:37] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:19:37] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] WARN - Invalid email format: invalid
+[2026-05-13 11:19:37] WARN - Invalid email format: test@
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:19:37] INFO - Library system initialized
+[2026-05-13 11:19:37] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:19:37] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:19:37] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:19:37] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:19:37] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:19:37] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:19:37] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:19:37] WARN - Invalid ISBN format: 123
+[2026-05-13 11:19:37] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:19:37] WARN - Invalid ISBN format: null
+[2026-05-13 11:30:46] INFO - Library system initialized
+[2026-05-13 11:30:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:30:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:30:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:30:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:30:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:30:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:30:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:30:46] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:31:15] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:31:28] INFO - Library system initialized
+[2026-05-13 11:31:28] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:31:28] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:31:28] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:31:28] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:31:28] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:31:28] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:31:28] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:33:10] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:33:22] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:33:38] INFO - Library system initialized
+[2026-05-13 11:33:38] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:33:38] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:33:38] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:33:38] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:33:38] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:33:38] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:33:38] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:33:38] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:35:10] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:43:46] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:43:46] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Search performed for: 'Java', results: 1
+[2026-05-13 11:43:46] INFO - Search performed for: 'Programming', results: 2
+[2026-05-13 11:43:46] INFO - Search performed for: 'Inception', results: 1
+[2026-05-13 11:43:46] INFO - Search performed for: 'NonExistent', results: 0
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:43:46] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:43:46] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:43:46] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:43:46] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:43:46] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:43:46] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] WARN - Invalid email format: invalid
+[2026-05-13 11:43:46] WARN - Invalid email format: test@
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:43:46] INFO - Library system initialized
+[2026-05-13 11:43:46] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:46] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:46] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:46] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:46] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:46] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:46] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:46] WARN - Invalid ISBN format: 123
+[2026-05-13 11:43:46] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:43:46] WARN - Invalid ISBN format: null
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:43:57] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:43:57] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Search performed for: 'Java', results: 1
+[2026-05-13 11:43:57] INFO - Search performed for: 'Programming', results: 2
+[2026-05-13 11:43:57] INFO - Search performed for: 'Inception', results: 1
+[2026-05-13 11:43:57] INFO - Search performed for: 'NonExistent', results: 0
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:43:57] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:43:57] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:43:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:43:57] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:43:57] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:43:57] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] WARN - Invalid email format: invalid
+[2026-05-13 11:43:57] WARN - Invalid email format: test@
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:43:57] INFO - Library system initialized
+[2026-05-13 11:43:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:43:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:43:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:43:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:43:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:43:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:43:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:43:57] WARN - Invalid ISBN format: 123
+[2026-05-13 11:43:57] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:43:57] WARN - Invalid ISBN format: null
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:45:45] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:45:45] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Search performed for: 'Java', results: 1
+[2026-05-13 11:45:45] INFO - Search performed for: 'Programming', results: 2
+[2026-05-13 11:45:45] INFO - Search performed for: 'Inception', results: 1
+[2026-05-13 11:45:45] INFO - Search performed for: 'NonExistent', results: 0
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:45:45] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:45:45] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:45:45] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:45:45] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:45:45] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:45:45] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] WARN - Invalid email format: invalid
+[2026-05-13 11:45:45] WARN - Invalid email format: test@
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:45:45] INFO - Library system initialized
+[2026-05-13 11:45:45] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:45] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:45] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:45] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:45] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:45] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:45] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:45] WARN - Invalid ISBN format: 123
+[2026-05-13 11:45:45] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:45:45] WARN - Invalid ISBN format: null
+[2026-05-13 11:45:57] INFO - Library system initialized
+[2026-05-13 11:45:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:45:57] INFO - Library system initialized
+[2026-05-13 11:45:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] INFO - Library system initialized
+[2026-05-13 11:45:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:57] WARN - Invalid email format: invalid
+[2026-05-13 11:45:57] WARN - Invalid email format: test@
+[2026-05-13 11:45:57] INFO - Library system initialized
+[2026-05-13 11:45:57] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:45:57] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:45:57] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:45:57] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:45:57] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:45:57] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:45:57] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:45:57] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:46:24] INFO - Library system initialized
+[2026-05-13 11:46:24] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:46:24] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:46:24] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:46:24] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:46:24] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:46:24] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:46:24] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:48:03] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:48:03] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:48:15] INFO - Library system initialized
+[2026-05-13 11:48:15] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:48:15] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:48:15] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:48:15] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:48:15] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:48:15] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:48:15] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:48:15] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:48:15] INFO - Item returned successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:48:15] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:50:29] INFO - Library system initialized
+[2026-05-13 11:50:29] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:29] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:29] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:29] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:29] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:29] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:29] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:29] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:29] INFO - Item returned successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:29] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Item added: New Book (ID: 2222222222)
+[2026-05-13 11:50:43] WARN - Attempted to add duplicate item: 2222222222
+[2026-05-13 11:50:43] INFO - Item added: The Matrix (ID: MOV002)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Search performed for: 'Java', results: 1
+[2026-05-13 11:50:43] INFO - Search performed for: 'Programming', results: 2
+[2026-05-13 11:50:43] INFO - Search performed for: 'Inception', results: 1
+[2026-05-13 11:50:43] INFO - Search performed for: 'NonExistent', results: 0
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] ERROR - Return attempt failed - Member not found: M9999
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Genre search for 'Programming', results: 2
+[2026-05-13 11:50:43] INFO - Genre search for 'Computer Science', results: 1
+[2026-05-13 11:50:43] INFO - Genre search for 'Sci-Fi', results: 1
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] DEBUG - Retrieved available items, count: 5
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:43] DEBUG - Retrieved available items, count: 4
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Creator search for 'John Author', results: 1
+[2026-05-13 11:50:43] INFO - Creator search for 'Christopher Nolan', results: 1
+[2026-05-13 11:50:43] INFO - Creator search for 'john', results: 1
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Member registered: Charlie Brown (ID: M1003)
+[2026-05-13 11:50:43] WARN - Attempted to add duplicate member: M1003
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:43] INFO - Item returned successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:43] WARN - Return attempt failed - Member doesn't have item: M1001, ID: 1234567890
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] ERROR - Borrow attempt failed - Member not found: M9999
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:43] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] WARN - Borrow attempt failed - Item not available: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Inception (MOV001)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Bob Smith (M1002), Item: Tech Weekly (MAG001)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] WARN - Invalid email format: invalid
+[2026-05-13 11:50:43] WARN - Invalid email format: test@
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] DEBUG - Retrieved all items, count: 5
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Java Programming (1234567890)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Inception (MOV001)
+[2026-05-13 11:50:43] INFO - Item borrowed successfully - Member: Alice Johnson (M1001), Item: Tech Weekly (MAG001)
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] ERROR - Borrow attempt failed - Item not found: 9999999999
+[2026-05-13 11:50:43] INFO - Library system initialized
+[2026-05-13 11:50:43] INFO - Item added: Java Programming (ID: 1234567890)
+[2026-05-13 11:50:43] INFO - Item added: Data Structures (ID: 0987654321)
+[2026-05-13 11:50:43] INFO - Item added: Web Development (ID: 1111111111)
+[2026-05-13 11:50:43] INFO - Item added: Inception (ID: MOV001)
+[2026-05-13 11:50:43] INFO - Item added: Tech Weekly (ID: MAG001)
+[2026-05-13 11:50:43] INFO - Member registered: Alice Johnson (ID: M1001)
+[2026-05-13 11:50:43] INFO - Member registered: Bob Smith (ID: M1002)
+[2026-05-13 11:50:43] WARN - Invalid ISBN format: 123
+[2026-05-13 11:50:43] WARN - Invalid ISBN format: abc1234567
+[2026-05-13 11:50:43] WARN - Invalid ISBN format: null
